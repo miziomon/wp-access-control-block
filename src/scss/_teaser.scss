@@ -1,0 +1,33 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Stili per i controlli nell'Inspector Sidebar dell'editor — metodologia BEM
+//
+// Block:    .wacb-controls
+// Element:  .wacb-controls__select
+//           .wacb-controls__toggle
+//           .wacb-controls__textarea
+//           .wacb-controls__help
+//
+// Nota: la maggior parte degli stili dei componenti WordPress
+// (SelectControl, ToggleControl, TextareaControl) è gestita dal core
+// di Gutenberg. Qui sovrascriviamo solo ciò che è necessario.
+// ─────────────────────────────────────────────────────────────────────────────
+
+.wacb-controls {
+
+	// Campo textarea per il messaggio teaser personalizzato.
+	// min-height garantisce spazio sufficiente per testi brevi.
+	&__textarea {
+		width: 100%;
+		min-height: 80px;
+		margin-top: 8px;
+	}
+
+	// Testo di aiuto sotto la textarea — stile discreto e leggibile.
+	&__help {
+		font-size: 12px;
+		color: #757575;
+		margin-top: 4px;
+		font-style: italic;
+		line-height: 1.4;
+	}
+}

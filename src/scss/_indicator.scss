@@ -1,0 +1,52 @@
+// Con @use le variabili non sono più globali: ogni partial deve dichiararle.
+// `as *` le rende disponibili senza prefisso namespace (es. $wacb-color-logged-in).
+@use 'variables' as *;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Indicatore visuale nell'editor — metodologia BEM
+//
+// Block:    .wacb-indicator
+// Element:  .wacb-indicator__badge
+// Modifier: .wacb-indicator--logged-in
+//           .wacb-indicator--logged-out
+//
+// Viene applicato ai blocchi con visibilità condizionale nell'editor
+// tramite il componente VisibilityIndicator.jsx.
+// Non interferisce con il layout del blocco grazie a position: relative
+// sul contenitore e position: absolute sul badge.
+// ─────────────────────────────────────────────────────────────────────────────
+
+.wacb-indicator {
+	position: relative;
+	transition: border-color 0.2s ease;
+
+	// Modificatore: contenuto riservato agli utenti loggati (bordo arancione).
+	&--logged-in {
+		border-left: $wacb-indicator-border-width solid $wacb-color-logged-in;
+	}
+
+	// Modificatore: contenuto visibile solo ai visitatori anonimi (bordo blu).
+	&--logged-out {
+		border-left: $wacb-indicator-border-width solid $wacb-color-logged-out;
+	}
+
+	// Badge testuale — posizionato in overlay nell'angolo in alto a destra.
+	// pointer-events: none evita che il badge interferisca con la selezione
+	// del blocco nell'editor (click passa attraverso al blocco sottostante).
+	&__badge {
+		position: absolute;
+		top: -2px;
+		right: -2px;
+		background: $wacb-color-badge-bg;
+		color: $wacb-color-badge-text;
+		padding: $wacb-badge-padding;
+		font-size: $wacb-badge-font-size;
+		line-height: 1;
+		border-radius: $wacb-badge-border-radius;
+		z-index: 1;
+		pointer-events: none;
+		white-space: nowrap;     // Impedisce che il badge vada a capo.
+		font-style: normal;      // Reset nel caso il contesto abbia stile corsivo.
+		font-weight: normal;     // Reset nel caso il contesto abbia stile grassetto.
+	}
+}

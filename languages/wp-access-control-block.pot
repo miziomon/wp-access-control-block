@@ -1,0 +1,127 @@
+# Copyright (C) 2026 Maurizio Pelizzone
+# This file is distributed under the same license as the WP Access Control Block plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Access Control Block 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/mauriziopelizzone/wp-access-control-block/issues\n"
+"POT-Creation-Date: 2026-04-02T00:00:00+02:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: WP-CLI 2.x\n"
+"X-Domain: wp-access-control-block\n"
+
+#. Plugin Name of the plugin
+msgid "WP Access Control Block"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://github.com/mauriziopelizzone/wp-access-control-block"
+msgstr ""
+
+#. Description of the plugin
+msgid "Control the visibility of any Gutenberg block based on user login status. Show or hide blocks for logged-in users, anonymous visitors, or everyone."
+msgstr ""
+
+#. Author of the plugin
+msgid "Maurizio Pelizzone"
+msgstr ""
+
+#: includes/BlockFilter.php
+msgid "Questo contenuto è riservato. Accedi per visualizzarlo."
+msgstr ""
+
+#: includes/Settings.php
+msgid "Controllo Accesso Blocchi"
+msgstr ""
+
+#: includes/Settings.php
+msgid "Messaggio Teaser Predefinito"
+msgstr ""
+
+#: includes/Settings.php
+msgid "Configura il messaggio mostrato ai visitatori quando un blocco è nascosto. Questo è il messaggio di fallback: ogni blocco può averne uno personalizzato."
+msgstr ""
+
+#: includes/Settings.php
+msgid "Abilita teaser predefinito"
+msgstr ""
+
+#: includes/Settings.php
+msgid "Se attivo, i blocchi nascosti senza teaser per-blocco mostrano il messaggio predefinito qui sotto."
+msgstr ""
+
+#: includes/Settings.php
+msgid "Messaggio teaser predefinito"
+msgstr ""
+
+#: includes/Settings.php
+msgid "Questo contenuto è riservato agli utenti registrati. <a href=\"{login_url}\">Accedi</a> per visualizzarlo."
+msgstr ""
+
+#: includes/Settings.php
+msgid "Puoi usare HTML (es. link). Usa {login_url} come segnaposto per il link alla pagina di login WordPress."
+msgstr ""
+
+#: includes/Settings.php
+msgid "Configura le impostazioni globali per WP Access Control Block. Le impostazioni per singolo blocco si trovano nell'Inspector Sidebar dell'editor."
+msgstr ""
+
+#: includes/Settings.php
+msgid "Salva impostazioni"
+msgstr ""
+
+#: includes/Settings.php
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr ""
+
+#: src/js/hooks/useVisibilityOptions.js
+msgid "Visibile a tutti"
+msgstr ""
+
+#: src/js/hooks/useVisibilityOptions.js
+msgid "Solo utenti loggati"
+msgstr ""
+
+#: src/js/hooks/useVisibilityOptions.js
+msgid "Solo visitatori anonimi"
+msgstr ""
+
+#: src/js/components/VisibilityControls.jsx
+msgid "Controllo Accesso"
+msgstr ""
+
+#: src/js/components/VisibilityControls.jsx
+msgid "Visibilità"
+msgstr ""
+
+#: src/js/components/VisibilityControls.jsx
+msgid "Mostra messaggio teaser"
+msgstr ""
+
+#: src/js/components/VisibilityControls.jsx
+msgid "Un messaggio verrà mostrato al posto del blocco nascosto."
+msgstr ""
+
+#: src/js/components/VisibilityControls.jsx
+msgid "Il blocco nascosto non mostrerà nulla (a meno che il teaser globale sia attivo)."
+msgstr ""
+
+#: src/js/components/VisibilityControls.jsx
+msgid "Messaggio teaser"
+msgstr ""
+
+#: src/js/components/VisibilityControls.jsx
+msgid "Lascia vuoto per usare il messaggio predefinito dalle impostazioni. Puoi usare {login_url} per inserire il link al login."
+msgstr ""
+
+#: src/js/components/VisibilityIndicator.jsx
+msgid "🔒 Solo loggati"
+msgstr ""
+
+#: src/js/components/VisibilityIndicator.jsx
+msgid "👁 Solo anonimi"
+msgstr ""

@@ -1,0 +1,21 @@
+{
+  "name": "wp-access-control-block",
+  "version": "1.0.0",
+  "description": "Control the visibility of any Gutenberg block based on user login status.",
+  "author": "Maurizio Pelizzone",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src/js",
+    "lint:css": "wp-scripts lint-style src/scss"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^31.8.0"
+  },
+  "overrides": {
+    "serialize-javascript": "^6.0.2",
+    "minimatch": "^10.0.1",
+    "webpack-dev-server": "^5.2.1"
+  }
+}

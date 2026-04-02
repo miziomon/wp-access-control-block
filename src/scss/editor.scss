@@ -1,0 +1,12 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Entry point SCSS per l'editor — WP Access Control Block
+//
+// Importa tutti i partial nell'ordine corretto:
+//   1. _variables  → variabili (devono precedere tutti gli altri)
+//   2. _indicator  → indicatore visuale dei blocchi con visibilità condizionale
+//   3. _teaser     → controlli nell'Inspector Sidebar (textarea, testo aiuto)
+// ─────────────────────────────────────────────────────────────────────────────
+
+@use 'variables';
+@use 'indicator';
+@use 'teaser';

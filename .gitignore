@@ -1,0 +1,20 @@
+# Dipendenze npm — non committare, si reinstallano con npm install
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
+npm-debug.log*
+
+# La cartella build/ VA committata (necessaria per distribuzione e WordPress.org)
+# build/

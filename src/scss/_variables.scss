@@ -1,0 +1,19 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Variabili SCSS per WP Access Control Block
+// ─────────────────────────────────────────────────────────────────────────────
+
+// Colori degli indicatori di visibilità nell'editor
+$wacb-color-logged-in:  #e67e22;           // Arancione — contenuto riservato ai loggati
+$wacb-color-logged-out: #3498db;           // Blu — contenuto riservato agli anonimi
+
+// Colori del badge testuale
+$wacb-color-badge-bg:   rgba(0, 0, 0, 0.7); // Sfondo scuro semi-trasparente
+$wacb-color-badge-text: #ffffff;             // Testo bianco sul badge
+
+// Dimensioni dell'indicatore
+$wacb-indicator-border-width: 3px;          // Spessore del bordo sinistro colorato
+
+// Dimensioni e spaziatura del badge
+$wacb-badge-padding:       2px 8px;         // Padding interno del badge
+$wacb-badge-font-size:     11px;            // Dimensione testo badge (discreto)
+$wacb-badge-border-radius: 3px;            // Angoli leggermente arrotondati
